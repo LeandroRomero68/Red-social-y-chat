@@ -1,0 +1,20 @@
+<script>
+import MainH1 from '../components/MainH1.vue';
+import GeneralPostsSection from '../components/posts/GeneralPostsSection.vue';
+
+export default {
+    name: 'Home',
+    components: { MainH1, GeneralPostsSection },
+}
+</script>
+
+<template>
+    <section class="flex flex-col justify-center items-center   my-4 border-b-4 border-l-4 border-r-4 border-slate-900 pb-8 w-4xl mx-auto">
+        <MainH1>Bienvenidos a EduFox</MainH1>
+        <img src="/logo.svg" alt="Logo de Link Campus" class="block w-32 mb-4">
+        <p class="text-center w-3xl">Acá podés postear lo que te gusta, ver qué comparten los demás y comentar en tiempo real. Conectá, expresate y hacé que tu voz se escuche.</p>
+    </section>
+    <section class="flex flex-col justify-center">
+        <GeneralPostsSection />
+    </section>
+</template>
